@@ -1,22 +1,24 @@
-BECOME. – Update 1.0
+BECOME. – UPDATE 2.0
 
-Enthaltene Dateien zum Ersetzen im GitHub-Repository:
+Enthaltene Dateien zum Hochladen ins Hauptverzeichnis deines GitHub-Repositories:
 - index.html
 - styles.css
 - app.js
 - sw.js
 - manifest.webmanifest
 
-Die bestehende icon.svg bleibt unverändert im Repository.
+icon.svg bleibt unverändert. Diese README muss nicht hochgeladen werden.
 
-Installation:
-1. In BECOME. unter Mehr ein JSON-Backup exportieren.
-2. ZIP entpacken.
-3. Die fünf genannten Dateien direkt in das Repository-Hauptverzeichnis hochladen und vorhandene Dateien ersetzen.
-4. Commit changes ausführen.
-5. Nach Veröffentlichung die Website in Safari/Browser neu laden. Falls die alte Version bleibt, Tab schließen und erneut öffnen.
+Neu in 2.0:
+- Wochenansicht im Verlauf mit Vor-/Zurück-Navigation
+- Vergangene Tagesaufgaben können nachträglich abgehakt/abgewählt werden
+- Stats-Zeiträume Woche, Monat, Jahr und Gesamt
+- Score-only-Statistik mit Bereichsfilter
+- Vier Designs: Dark Premium, Dark Minimal, Light Premium und Forest
+- Erinnerungen und Import/Export sind nicht enthalten
+- Service-Worker-Cache wurde aktualisiert
 
-Hinweis:
-- Daten bleiben lokal im Browser. Das Update migriert das bisherige Datenformat.
-- Der Verlauf wird ab dem ersten Start mit dieser Version schrittweise mit Tages-Snapshots aufgebaut. Frühere Tage können nur so genau sein, wie es die bisher gespeicherten Daten erlauben.
-- Kein Cloud-Sync und keine Benutzerkonten.
+WICHTIG:
+Vor dem Update die vorhandene App nicht löschen. Die App speichert Daten lokal im Browser. Vorhandene lokale Daten sollten durch das Ersetzen der Dateien nicht gelöscht werden; eine Garantie gibt es ohne gerätespezifischen Test nicht.
+
+Historische Tage ohne bereits gespeicherten Tages-Snapshot werden nicht nachträglich aus den aktuellen Routinen rekonstruiert. Ab dem Update neu erfasste Tage erhalten Tages-Snapshots.
