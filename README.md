@@ -1,27 +1,18 @@
-# BECOME. PWA – Starter 0.1
+# BECOME. PWA – Update 0.3
 
-Mobile-first Progressive Web App mit:
-- Tages-Dashboard und punktbasiertem Tages-Score
-- Routinen: täglich, Mo–Fr oder wöchentlich am Montag
-- eigene Bereiche und Bereichs-Scores
-- Haupt-Score als gleich gewichteter Durchschnitt der ausgewählten Bereiche
-- 7-Tage-Verlauf und Coach-Vorschau
-- lokale Speicherung im Browser und JSON-Backup
-- PWA-Manifest und Offline-App-Shell
+Neu in dieser Version:
+- Unter „Bereiche“ gibt es für jeden Lebensbereich „Aufgaben ansehen“.
+- Die Detailansicht zeigt die zugeordneten Routinen, Punkte und Wiederholungen.
+- Routinen können direkt aus der Bereichs-Detailansicht bearbeitet werden.
+- Bereiche können gelöscht werden. Zur Sicherheit fragt die App nach einer Bestätigung; die zugeordneten Routinen werden dann ebenfalls aus der aktiven Planung entfernt.
+- Bereiche können weiterhin über das Formular neu hinzugefügt werden.
+- Routinen bearbeiten/löschen und gleich gewichteter Haupt-Score aus Update 0.2 bleiben enthalten.
 
-## Kostenlos veröffentlichen mit GitHub Pages
-1. Kostenloses Konto auf https://github.com erstellen.
-2. Neues öffentliches Repository `become-pwa` erstellen.
-3. Alle Dateien dieses Ordners ins Repository hochladen.
-4. Settings → Pages → Deploy from a branch → `main` / `root` → Save.
-5. Die von GitHub angezeigte Website-Adresse in Safari auf dem iPhone öffnen.
-6. Safari: Teilen → Zum Home-Bildschirm.
+## GitHub Pages aktualisieren
+1. Vor dem Update in BECOME. unter „Mehr“ ein JSON-Backup exportieren.
+2. ZIP entpacken.
+3. Im GitHub-Repository `become` → Add file → Upload files.
+4. Die sieben Dateien aus diesem Ordner direkt ins Repository-Hauptverzeichnis ziehen.
+5. Commit changes bestätigen. GitHub Pages veröffentlicht automatisch.
 
-Die Seite wird erst nach diesem Schritt veröffentlicht. HTTPS wird von GitHub Pages bereitgestellt. Kein Mac nötig.
-
-## Wichtig
-- Daten liegen zunächst nur lokal in diesem Browser auf diesem Gerät. JSON-Backup regelmäßig exportieren.
-- Für PWA/Offline-Funktionen ist HTTPS oder localhost erforderlich.
-- iPhone-Installation erfolgt in Safari über Teilen → Zum Home-Bildschirm.
-- Noch nicht enthalten: Benutzerkonten, Cloud-Sync, echter KI-Coach, vollständige Kalenderhistorie, Aufgaben bearbeiten/archivieren und produktionsreife Datenschutzprüfung.
-- Diese erste Version ist ein funktionsfähiger Quellcode-Starter, noch nicht live gehostet und noch nicht umfassend auf allen Geräten getestet.
+Hinweis: Daten bleiben lokal im Browser. Historische Punktstände sind noch nicht vollständig unveränderlich gespeichert.
