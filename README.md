@@ -1,6 +1,8 @@
-# BECOME. PWA – Update 0.3
+# BECOME. PWA – Update 0.4
 
-Neu in dieser Version:
+Enthält alle Funktionen aus Update 0.3. Zusätzlich wurde der Service-Worker-Cache auf v4 aktualisiert, damit Browser die neue Version leichter übernehmen.
+
+Enthaltene Funktionen:
 - Unter „Bereiche“ gibt es für jeden Lebensbereich „Aufgaben ansehen“.
 - Die Detailansicht zeigt die zugeordneten Routinen, Punkte und Wiederholungen.
 - Routinen können direkt aus der Bereichs-Detailansicht bearbeitet werden.
