@@ -1,24 +1,16 @@
-BECOME. – UPDATE 2.0
+BECOME. – Update 2.1
 
-Enthaltene Dateien zum Hochladen ins Hauptverzeichnis deines GitHub-Repositories:
-- index.html
-- styles.css
-- app.js
-- sw.js
-- manifest.webmanifest
+Enthalten:
+- Vier jederzeit wechselbare Designs: Dark Premium, Dark Minimal, Light Premium und Forest.
+- Tagesnavigation auf Home mit Zurück/Vorwärts, Datumsauswahl und Heute-Schaltfläche.
+- Vergangene Tage können anhand ihrer gespeicherten Tages-Snapshots bearbeitet werden; Änderungen wirken nur auf den ausgewählten Tag.
+- Zukünftige Tage sind nur zur Ansicht.
+- Bestehende App-Daten bleiben im bisherigen localStorage-Schlüssel become-pwa-v1. Die Theme-Auswahl wird separat unter become-theme gespeichert.
 
-icon.svg bleibt unverändert. Diese README muss nicht hochgeladen werden.
+Installation/Update:
+1. ZIP entpacken.
+2. Alle enthaltenen Dateien im GitHub-Repository-Root hochladen und gleichnamige Dateien ersetzen.
+3. Commit direkt auf main.
+4. Seite neu laden. Falls die alte Version erscheint, Browser/PWA einmal vollständig schließen und erneut öffnen.
 
-Neu in 2.0:
-- Wochenansicht im Verlauf mit Vor-/Zurück-Navigation
-- Vergangene Tagesaufgaben können nachträglich abgehakt/abgewählt werden
-- Stats-Zeiträume Woche, Monat, Jahr und Gesamt
-- Score-only-Statistik mit Bereichsfilter
-- Vier Designs: Dark Premium, Dark Minimal, Light Premium und Forest
-- Erinnerungen und Import/Export sind nicht enthalten
-- Service-Worker-Cache wurde aktualisiert
-
-WICHTIG:
-Vor dem Update die vorhandene App nicht löschen. Die App speichert Daten lokal im Browser. Vorhandene lokale Daten sollten durch das Ersetzen der Dateien nicht gelöscht werden; eine Garantie gibt es ohne gerätespezifischen Test nicht.
-
-Historische Tage ohne bereits gespeicherten Tages-Snapshot werden nicht nachträglich aus den aktuellen Routinen rekonstruiert. Ab dem Update neu erfasste Tage erhalten Tages-Snapshots.
+Hinweis: Daten bleiben bei gleichem Browser, Gerät und Website-Ursprung normalerweise erhalten. Vor größeren Änderungen empfiehlt sich unabhängig davon ein eigenes Backup des Browsers.
